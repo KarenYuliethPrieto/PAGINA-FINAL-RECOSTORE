@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - RecoStore</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contacto.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+<header>
+  <nav class="navbar container">
+    <div class="nav-brand">
+      <h1>Reco<span>Store</span></h1>
+    </div>
+    <div class="nav-menu" id="navMenu">
+      <a href="index.html">Inicio</a>
+      <a href="recommendations.html">Recomendaciones</a>
+      <a href="registro.html">Registro</a>
+      <a href="conocenos.html">Conócenos</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+    <div class="nav-actions">
+      <a href="cart.html" class="cart-icon" id="headerCartButton">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="headerCartCount">0</span>
+      </a>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema">🌙</button>
+    </div>
+    <div class="hamburger" id="hamburgerBtn" tabindex="0" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+</header>
+    <main class="main-content container">
+        <section class="contact-form-section">
+            <h1 class="text-center">Contáctanos</h1>
+            <p class="text-center">Estamos aquí para ayudarte. Por favor, completa el formulario y nos pondremos en contacto contigo lo antes posible.</p>
+            <div class="form-card">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre:</label>
+                        <input type="text" id="name" name="name" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico:</label>
+                        <input type="email" id="email" name="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Asunto:</label>
+                        <input type="text" id="subject" name="subject" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje:</label>
+                        <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+            <div id="notification" class="notification-contact">¡Mensaje enviado con éxito! Te responderemos pronto.</div>
+        </section>
+    </main>
+
+      <footer>
+    <div class="footer-content">
+      <div class="footer-column">
+        <h3>RecoStore</h3>
+        <p>Tu destino para descubrir nuevo contenido entretenido adaptado a tus gustos y preferencias.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h3>Enlaces rápidos</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="recommendations.html">Recomendaciones</a></li>
+          <li><a href="registro.html">Registro</a></li>
+          <li><a href="conocenos.html">Conócenos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Categorías</h3>
+        <ul class="footer-links">
+          <li><a href="recommendations.html?category=libro">Libros</a></li>
+          <li><a href="recommendations.html?category=musica">Música</a></li>
+          <li><a href="recommendations.html?category=pelicula">Películas</a></li>
+          <li><a href="recommendations.html">Todas las categorías</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Contacto</h3>
+        <p><i class="fas fa-envelope"></i> info@recostore.com</p>
+         <p><i class="fas fa-map-marker-alt"></i> Medellín, Colombia</p>
+        <p><i class="fas fa-phone"></i> +57 1 234 5678</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 RecoStore - Desarrollado por Karen Prieto | En formación en el SENA
+    </div>
+  </footer>
+
+  <div class="floating-cart">
+    <a href="cart.html" class="cart-button" id="floatingCartButton">
+      <i class="fas fa-shopping-cart"></i>
+      <span class="cart-count" id="floatingCartCount">0</span>
+    </a>
+  </div>
+  <script src="java/theme.js"></script>
+  <script src="java/categories.js"></script>
+  <script src="java/main.js"></script>
+</body>
+</html>

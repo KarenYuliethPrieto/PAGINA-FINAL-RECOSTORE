@@ -1,0 +1,36 @@
+
+
+/* Registration Form */
+.registro-card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--card-shadow);
+    padding: 2rem;
+    max-width: 500px;
+    margin: 2rem auto;
+}
+
+.registro-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary);
+}
+
+.preferencias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.preferencias label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+    color: var(--text-color);
+}
+
+.preferencias input[type="checkbox"] {
+    accent-color: var(--primary);
+}

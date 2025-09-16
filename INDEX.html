@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecoStore - Inicio</title>
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar container">
+            <div class="nav-brand">
+                <h1>Reco<span>Store</span></h1>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Inicio</a>
+                <a href="recommendations.html">Recomendaciones</a>
+                <a href="registro.html">Registro</a>
+                <a href="conocenos.html">Conócenos</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon" id="headerCartButton">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="headerCartCount">0</span>
+                </a>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema">🌙</button>
+            </div>
+            <div class="hamburger" id="hamburgerBtn" tabindex="0" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Descubre contenido que realmente te gustará</h1>
+            <p>RecoStore te recomienda libros, música y películas basados en tus preferencias personales. Encuentra tu próximo favorito entre miles de opciones.</p>
+            <div class="hero-buttons">
+                <a href="registro.html" class="btn btn-primary">¡Quiero descubrir!</a>
+                <a href="recommendations.html" class="btn btn-secondary">Sorpréndeme</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>¿Por qué elegir RecoStore?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Recomendaciones inteligentes</h3>
+                    <p>Nuestro algoritmo aprende de tus gustos para sugerirte contenido que realmente disfrutarás.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-filter"></i>
+                    </div>
+                    <h3>Filtros personalizados</h3>
+                    <p>Encuentra exactamente lo que buscas con nuestros filtros por categoría, género y preferencias.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Experiencia personalizada</h3>
+                    <p>Elige entre modo claro u oscuro para una experiencia de usuario adaptada a tus preferencias.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explora nuestras categorías</h2>
+                <p>Descubre una amplia variedad de contenido entretenido adaptado a tus gustos</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80" alt="Libros">
+                    <div class="category-overlay">
+                        <h3>Libros</h3>
+                        <p>De bestsellers a joyas ocultas, encuentra tu próxima gran lectura.</p>
+                        <a href="recommendations.html?category=libro" class="category-link">Ver libros</a>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=80" alt="Música">
+                    <div class="category-overlay">
+                        <h3>Música</h3>
+                        <p>Nuevos artistas y los clásicos de siempre para tu banda sonora personal.</p>
+                        <a href="recommendations.html?category=musica" class="category-link">Ver música</a>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80" alt="Películas">
+                    <div class="category-overlay">
+                        <h3>Películas</h3>
+                        <p>Películas de todos los géneros que se ajustan perfectamente a tu estado de ánimo.</p>
+                        <a href="recommendations.html?category=pelicula" class="category-link">Ver películas</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="cta">
+        <div class="container cta-content">
+            <h2>¡Únete a nuestra comunidad de amantes del contenido!</h2>
+            <p>Regístrate hoy para obtener recomendaciones personalizadas y exclusivas.</p>
+            <a href="registro.html" class="btn btn-primary">Crear cuenta</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-column">
+                <h3>RecoStore</h3>
+                <p>Descubre, explora y disfruta del mejor contenido adaptado a ti.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Navegación</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="recommendations.html">Recomendaciones</a></li>
+                    <li><a href="registro.html">Registro</a></li>
+                    <li><a href="conocenos.html">Conócenos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Categorías</h3>
+                <ul class="footer-links">
+                    <li><a href="recommendations.html?category=libro">Libros</a></li>
+                    <li><a href="recommendations.html?category=musica">Música</a></li>
+                    <li><a href="recommendations.html?category=pelicula">Películas</a></li>
+                    <li><a href="recommendations.html">Todas las categorías</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <p><i class="fas fa-envelope"></i> info@recostore.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Medellín, Colombia</p>
+                <p><i class="fas fa-phone"></i> +57 1 234 5678</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025 RecoStore - Desarrollado por Karen Prieto | En formación en el SENA
+        </div>
+    </footer>
+    <div class="floating-cart">
+        <a href="cart.html" class="cart-button" id="floatingCartButton">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="floatingCartCount">0</span>
+        </a>
+    </div>
+    <script src="java/theme.js"></script>
+    <script src="java/categories.js"></script>
+    <script src="java/main.js"></script>
+</body>
+</html>

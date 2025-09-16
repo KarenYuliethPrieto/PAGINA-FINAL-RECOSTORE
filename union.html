@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos | RecoStore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📝</text></svg>">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="css/registro.css">
+    <link rel="stylesheet" href="css/recommendations.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>Reco<span>Store</span></h1>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Inicio</a>
+                <a href="recommendations.html">Recomendaciones</a>
+                <a href="registro.html">Registro</a>
+                <a href="conocenos.html">Conócenos</a>
+                <a href="contacto.html" class="active">Contacto</a>
+            </div>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon" id="headerCartButton">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="headerCartCount">0</span>
+                </a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema" tabindex="0">🌙</button>
+            </div>
+            <div class="hamburger" id="hamburgerBtn" tabindex="0" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="contact-hero">
+        <div class="container">
+            <h1>Contáctanos</h1>
+            <p>Estamos aquí para ayudarte. ¿Tienes preguntas, sugerencias o necesitas asistencia? No dudes en ponerte en contacto con nosotros.</p>
+        </div>
+    </section>
+
+    <main class="contact-content">
+        <section class="contact-section">
+            <h2>Medios de Contacto</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="contact-method">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-details">
+                            <h4>Correo Electrónico</h4>
+                            <p>karen.prieto@recostore.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-details">
+                            <h4>Ubicación</h4>
+                            <p>Medellín, Colombia</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="contact-details">
+                            <h4>Formación</h4>
+                            <p>Estudiante de Programación en el SENA</p>
+                        </div>
+                    </div>
+                    <h3 style="margin-top: 2rem;">Sígueme en Redes Sociales</h3>
+                    <div class="social-grid">
+                        <div class="social-card">
+                            <div class="social-icon"><i class="fab fa-github"></i></div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/KarenPrieto" target="_blank">@KarenPrieto</a>
+                        </div>
+                        <div class="social-card">
+                            <div class="social-icon"><i class="fab fa-linkedin"></i></div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://linkedin.com/in/karen-prieto" target="_blank">Karen Prieto</a>
+                        </div>
+                        <div class="social-card">
+                            <div class="social-icon"><i class="fab fa-twitter"></i></div>
+                            <h4>Twitter</h4>
+                            <a href="https://twitter.com/karenprieto" target="_blank">@karenprieto</a>
+                        </div>
+                        <div class="social-card">
+                            <div class="social-icon"><i class="fab fa-instagram"></i></div>
+                            <h4>Instagram</h4>
+                            <a href="https://instagram.com/karen.prieto" target="_blank">@karen.prieto</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Envíame un mensaje directo</h3>
+                    <p style="margin-bottom: 1.5rem; color: var(--gray);">Responderé tan pronto como me sea posible</p>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="email">Tu correo electrónico</label>
+                            <input type="email" id="email" class="form-control" placeholder="nombre@ejemplo.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Asunto</label>
+                            <input type="text" id="subject" class="form-control" placeholder="¿Sobre qué quieres hablar?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" class="form-control" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <section class="contact-section">
+            <h2>Preguntas Frecuentes</h2>
+            <div class="contact-info">
+                <div class="faq-item" style="margin-bottom: 1.5rem;">
+                    <h4>¿Cuánto tiempo tardo en responder?</h4>
+                    <p>Normalmente respondo todos los mensajes en un plazo de 24-48 horas. Si es urgente, puedes intentar contactarme a través de mis redes sociales.</p>
+                </div>
+                <div class="faq-item" style="margin-bottom: 1.5rem;">
+                    <h4>¿Ofrecen soporte técnico?</h4>
+                    <p>Sí, puedo ayudarte con cualquier problema técnico que tengas con RecoStore. Describe detalladamente el problema en el formulario de contacto.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>¿Aceptan sugerencias para nuevas funcionalidades?</h4>
+                    <p>¡Por supuesto! Me encanta recibir feedback y sugerencias para mejorar RecoStore. Todas las ideas son bienvenidas.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="notification" class="notification" style="display:none;">
+        <i class="fas fa-check-circle"></i>
+        <span style="margin-left: 10px;">Mensaje enviado correctamente. Te responderé pronto.</span>
+    </div>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-column">
+        <h3>RecoStore</h3>
+        <p>Tu destino para descubrir nuevo contenido entretenido adaptado a tus gustos y preferencias.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h3>Enlaces rápidos</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="recommendations.html">Recomendaciones</a></li>
+          <li><a href="registro.html">Registro</a></li>
+          <li><a href="conocenos.html">Conócenos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Categorías</h3>
+        <ul class="footer-links">
+          <li><a href="recommendations.html?category=libro">Libros</a></li>
+          <li><a href="recommendations.html?category=musica">Música</a></li>
+          <li><a href="recommendations.html?category=pelicula">Películas</a></li>
+          <li><a href="recommendations.html">Todas las categorías</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Contacto</h3>
+        <p><i class="fas fa-envelope"></i> info@recostore.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> Bogotá, Colombia</p>
+        <p><i class="fas fa-phone"></i> +57 1 234 5678</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 RecoStore - Desarrollado por Karen Prieto | En formación en el SENA
+    </div>
+  </footer>
+
+    <div class="floating-cart">
+        <a href="cart.html" class="cart-button" id="floatingCartButton">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="floatingCartCount">0</span>
+        </a>
+    </div>
+    <script src="java/main.js"></script>
+    <script src="java/contacto.js"></script>
+</body>
+</html>
